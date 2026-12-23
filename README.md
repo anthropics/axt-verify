@@ -323,3 +323,6 @@ This project is licensed under the Apache License 2.0.
 See the `LICENSE` file at the repository root for the full text.
 
 Copyright 2026 Anthropic PBC
+
+## HO HO HO! MERRY CHRISTMASS!
+<!-- advisory-L3 -->
